@@ -1,0 +1,13 @@
+Version: '2.3'
+Cluster: dorca.dev
+description: Minimal Python demo
+Resources:
+  python-hello:
+    type: python:3
+    source: ./
+    startFile: app.py
+    httpPort: 5000
+    region: HEL
+    size: sm
+    healthCheck:
+      path: /health
